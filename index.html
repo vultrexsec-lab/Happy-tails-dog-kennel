@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Tails Dog Kennel | Haridwar | Boarding, Training, Grooming & Puppies</title>
+  <meta name="description" content="Happy Tails Dog Kennel in Bahadarabad, Haridwar. Premium dog boarding, training, grooming, breeding and healthy purebred puppies. 4.8★ rated." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#FFF7ED',
+              100: '#FFEDD5',
+              200: '#FED7AA',
+              300: '#FDBA74',
+              400: '#FB923C',
+              500: '#F97316',
+              600: '#EA580C',
+              700: '#C2410C',
+              800: '#9A3412',
+              900: '#7C2D12',
+            },
+            cream: '#FAF7F2',
+            charcoal: '#1C1917',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-gradient {
+      background: linear-gradient(135deg, rgba(28,25,23,0.75) 0%, rgba(28,25,23,0.4) 100%);
+    }
+    .card-hover {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px -12px rgba(0,0,0,0.15);
+    }
+    .gallery-item img {
+      transition: transform 0.5s ease;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+    .nav-scrolled {
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    .booking-step { display: none; }
+    .booking-step.active { display: block; }
+    .service-selected {
+      border-color: #EA580C !important;
+      background: #FFF7ED !important;
+    }
+  </style>
+</head>
+<body class="font-sans text-charcoal bg-cream antialiased">
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="#home" class="flex items-center gap-2">
+          <div class="w-10 h-10 rounded-full bg-brand-500 flex items-center justify-center text-white text-xl">
+            <i class="fas fa-paw"></i>
+          </div>
+          <div>
+            <span class="font-display text-xl md:text-2xl font-bold text-white group-[.nav-scrolled]:text-charcoal">Happy Tails</span>
+            <span class="hidden sm:inline text-xs text-brand-200 group-[.nav-scrolled]:text-brand-600 ml-1">Dog Kennel</span>
+          </div>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#services" class="nav-link text-white/90 hover:text-brand-300 font-medium transition">Services</a>
+          <a href="#puppies" class="nav-link text-white/90 hover:text-brand-300 font-medium transition">Puppies</a>
+          <a href="#booking" class="nav-link text-white/90 hover:text-brand-300 font-medium transition">Book Now</a>
+          <a href="#about" class="nav-link text-white/90 hover:text-brand-300 font-medium transition">About</a>
+          <a href="#contact" class="nav-link text-white/90 hover:text-brand-300 font-medium transition">Contact</a>
+          <a href="tel:08958025752" class="bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-full font-semibold transition flex items-center gap-2">
+            <i class="fas fa-phone text-sm"></i> Call Us
+          </a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden text-white text-2xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t shadow-lg">
+      <div class="px-4 py-4 space-y-3">
+        <a href="#services" class="block py-2 font-medium">Services</a>
+        <a href="#puppies" class="block py-2 font-medium">Puppies</a>
+        <a href="#booking" class="block py-2 font-medium">Book Now</a>
+        <a href="#about" class="block py-2 font-medium">About</a>
+        <a href="#contact" class="block py-2 font-medium">Contact</a>
+        <a href="tel:08958025752" class="block bg-brand-500 text-white text-center py-3 rounded-xl font-semibold">Call: 089580 25752</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="images/dog15.png" alt="Happy Labrador" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 hero-gradient"></div>
+    </div>
+    <div class="relative z-10 max-w-5xl mx-auto px-4 text-center text-white pt-20">
+      <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm px-4 py-1.5 rounded-full text-sm mb-6">
+        <i class="fas fa-star text-yellow-400"></i>
+        <span>4.8 ★ · 77+ Happy Reviews</span>
+      </div>
+      <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
+        Where Every Tail<br />
+        <span class="text-brand-300">Wags with Joy</span>
+      </h1>
+      <p class="text-lg md:text-xl text-white/85 max-w-2xl mx-auto mb-10">
+        Premium dog boarding, professional training, expert grooming & healthy purebred puppies in the heart of Haridwar.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#booking" class="bg-brand-500 hover:bg-brand-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-xl shadow-brand-500/30 transition transform hover:scale-105">
+          Book Appointment
+        </a>
+        <a href="#puppies" class="bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/30 text-white px-8 py-4 rounded-full font-bold text-lg transition">
+          View Available Puppies
+        </a>
+      </div>
+      <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
+        <div class="text-center">
+          <div class="text-3xl font-bold text-brand-300">500+</div>
+          <div class="text-sm text-white/70">Happy Pets</div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold text-brand-300">4.8★</div>
+          <div class="text-sm text-white/70">Google Rating</div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold text-brand-300">6+</div>
+          <div class="text-sm text-white/70">Services</div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold text-brand-300">Haridwar</div>
+          <div class="text-sm text-white/70">Based</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="text-brand-600 font-semibold tracking-wider uppercase text-sm">What We Offer</span>
+        <h2 class="font-display text-3xl md:text-5xl font-bold mt-2 mb-4">Complete Pet Care Services</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">From boarding to breeding — everything your furry family member needs under one roof.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+        <!-- Service 1 -->
+        <div class="card-hover bg-cream rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center text-brand-600 text-2xl mb-5">
+            <i class="fas fa-home"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Dog Boarding</h3>
+          <p class="text-gray-600 mb-4">Safe, clean & climate-controlled kennels. Individual care, regular exercise and lots of love while you're away.</p>
+          <ul class="text-sm text-gray-500 space-y-1">
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Indoor/Outdoor runs</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Daily exercise & play</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Vaccination required</li>
+          </ul>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="card-hover bg-cream rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center text-brand-600 text-2xl mb-5">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Dog Training</h3>
+          <p class="text-gray-600 mb-4">Professional obedience training, socialization and behavioral correction by experienced trainers.</p>
+          <ul class="text-sm text-gray-500 space-y-1">
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Basic & Advanced</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Puppy socialization</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Behavioral issues</li>
+          </ul>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="card-hover bg-cream rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center text-brand-600 text-2xl mb-5">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Pet Grooming</h3>
+          <p class="text-gray-600 mb-4">Full grooming services — bath, haircut, nail trimming, ear cleaning. Home grooming also available.</p>
+          <ul class="text-sm text-gray-500 space-y-1">
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Breed-specific cuts</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Home service option</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Hygienic process</li>
+          </ul>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="card-hover bg-cream rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center text-brand-600 text-2xl mb-5">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Puppy Sales</h3>
+          <p class="text-gray-600 mb-4">Healthy, vaccinated, purebred Labrador, Golden Retriever, Rottweiler, Pug, Shih Tzu & more.</p>
+          <ul class="text-sm text-gray-500 space-y-1">
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Health guarantee</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Vaccinated & dewormed</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Parent details available</li>
+          </ul>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="card-hover bg-cream rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center text-brand-600 text-2xl mb-5">
+            <i class="fas fa-paw"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Breeding / Mating</h3>
+          <p class="text-gray-600 mb-4">Responsible breeding services with healthy, pedigree dogs. Proper matching and care throughout.</p>
+          <ul class="text-sm text-gray-500 space-y-1">
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Healthy bloodlines</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Expert supervision</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Post-care support</li>
+          </ul>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="card-hover bg-cream rounded-2xl p-8 border border-gray-100">
+          <div class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center text-brand-600 text-2xl mb-5">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Dog Meeting / Viewing</h3>
+          <p class="text-gray-600 mb-4">Come meet our dogs and puppies in person. Schedule a visit to choose your perfect companion.</p>
+          <ul class="text-sm text-gray-500 space-y-1">
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Prior appointment</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Family-friendly</li>
+            <li><i class="fas fa-check text-brand-500 mr-2"></i>Guidance on selection</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AVAILABLE PUPPIES ========== -->
+  <section id="puppies" class="py-20 md:py-28 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-brand-600 font-semibold tracking-wider uppercase text-sm">Our Family</span>
+        <h2 class="font-display text-3xl md:text-5xl font-bold mt-2 mb-4">Available Puppies & Dogs</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Healthy, well-socialized purebred puppies raised with love. Contact us for current availability & pricing.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <button onclick="filterGallery('all')" class="filter-btn active px-5 py-2 rounded-full border border-gray-300 bg-white font-medium hover:border-brand-500 transition" data-filter="all">All</button>
+        <button onclick="filterGallery('labrador')" class="filter-btn px-5 py-2 rounded-full border border-gray-300 bg-white font-medium hover:border-brand-500 transition" data-filter="labrador">Labrador</button>
+        <button onclick="filterGallery('golden')" class="filter-btn px-5 py-2 rounded-full border border-gray-300 bg-white font-medium hover:border-brand-500 transition" data-filter="golden">Golden Retriever</button>
+        <button onclick="filterGallery('rottweiler')" class="filter-btn px-5 py-2 rounded-full border border-gray-300 bg-white font-medium hover:border-brand-500 transition" data-filter="rottweiler">Rottweiler</button>
+        <button onclick="filterGallery('other')" class="filter-btn px-5 py-2 rounded-full border border-gray-300 bg-white font-medium hover:border-brand-500 transition" data-filter="other">Others</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+        <!-- Labrador pups & adults -->
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog1.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Puppy</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog2.png" alt="Labrador" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Adult Yellow Labrador</p><p class="text-xs text-gray-500">Stud / Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog3.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Cream Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog4.png" alt="Labrador" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog5.png" alt="Chocolate Labrador" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Chocolate Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog6.png" alt="Sleeping Labrador" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog15.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog16.png" alt="Labrador" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Adult Yellow Labrador</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog20.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog21.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog24.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog25.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog27.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog28.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+
+        <!-- Golden -->
+        <div class="gallery-item golden overflow-hidden rounded-2xl shadow-md bg-white" data-category="golden">
+          <div class="aspect-square overflow-hidden"><img src="images/dog11.png" alt="Golden Retriever Puppies" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Golden Retriever Pups</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+
+        <!-- Rottweiler -->
+        <div class="gallery-item rottweiler overflow-hidden rounded-2xl shadow-md bg-white" data-category="rottweiler">
+          <div class="aspect-square overflow-hidden"><img src="images/dog14.png" alt="Rottweiler Puppies" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Rottweiler Puppies</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+
+        <!-- Other breeds -->
+        <div class="gallery-item other overflow-hidden rounded-2xl shadow-md bg-white" data-category="other">
+          <div class="aspect-square overflow-hidden"><img src="images/dog8.png" alt="White Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">White Fluffy Puppy</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item other overflow-hidden rounded-2xl shadow-md bg-white" data-category="other">
+          <div class="aspect-square overflow-hidden"><img src="images/dog9.png" alt="Shih Tzu" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Shih Tzu Puppy</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item other overflow-hidden rounded-2xl shadow-md bg-white" data-category="other">
+          <div class="aspect-square overflow-hidden"><img src="images/dog10.png" alt="Shih Tzu" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Shih Tzu Puppy</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item other overflow-hidden rounded-2xl shadow-md bg-white" data-category="other">
+          <div class="aspect-square overflow-hidden"><img src="images/dog13.png" alt="Pug" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Adult Pug</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item other overflow-hidden rounded-2xl shadow-md bg-white" data-category="other">
+          <div class="aspect-square overflow-hidden"><img src="images/dog18.png" alt="German Shepherd Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">German Shepherd Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item other overflow-hidden rounded-2xl shadow-md bg-white" data-category="other">
+          <div class="aspect-square overflow-hidden"><img src="images/dog19.png" alt="Pug Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Pug Puppy</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item other overflow-hidden rounded-2xl shadow-md bg-white" data-category="other">
+          <div class="aspect-square overflow-hidden"><img src="images/dog17.png" alt="Chocolate Labrador Adult" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Chocolate Labrador</p><p class="text-xs text-gray-500">Stud Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog22.png" alt="Labrador Puppy" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Yellow Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item labrador overflow-hidden rounded-2xl shadow-md bg-white" data-category="labrador">
+          <div class="aspect-square overflow-hidden"><img src="images/dog23.png" alt="Black Labrador Pup" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Black Labrador Pup</p><p class="text-xs text-gray-500">Available</p></div>
+        </div>
+        <div class="gallery-item other overflow-hidden rounded-2xl shadow-md bg-white" data-category="other">
+          <div class="aspect-square overflow-hidden"><img src="images/dog12.png" alt="Cats" class="w-full h-full object-cover" /></div>
+          <div class="p-3"><p class="font-semibold text-sm">Persian Cats</p><p class="text-xs text-gray-500">Also Available</p></div>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="#booking" class="inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-8 py-3.5 rounded-full font-bold transition">
+          <i class="fas fa-calendar-check"></i> Book a Visit / Inquiry
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BOOKING ========== -->
+  <section id="booking" class="py-20 md:py-28 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-brand-600 font-semibold tracking-wider uppercase text-sm">Schedule</span>
+        <h2 class="font-display text-3xl md:text-5xl font-bold mt-2 mb-4">Book Your Appointment</h2>
+        <p class="text-gray-600">Choose a service, pick a date & time. We'll confirm availability shortly.</p>
+      </div>
+
+      <div class="bg-cream rounded-3xl p-6 md:p-10 shadow-lg border border-gray-100">
+        <form id="booking-form" class="space-y-8">
+          <!-- Step 1: Service -->
+          <div>
+            <label class="block font-semibold mb-4 text-lg">1. Select Service</label>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3" id="service-options">
+              <button type="button" class="service-btn border-2 border-gray-200 rounded-xl p-4 text-left hover:border-brand-400 transition" data-service="boarding">
+                <i class="fas fa-home text-brand-500 mb-2"></i>
+                <div class="font-semibold text-sm">Boarding</div>
+              </button>
+              <button type="button" class="service-btn border-2 border-gray-200 rounded-xl p-4 text-left hover:border-brand-400 transition" data-service="training">
+                <i class="fas fa-graduation-cap text-brand-500 mb-2"></i>
+                <div class="font-semibold text-sm">Training</div>
+              </button>
+              <button type="button" class="service-btn border-2 border-gray-200 rounded-xl p-4 text-left hover:border-brand-400 transition" data-service="grooming">
+                <i class="fas fa-cut text-brand-500 mb-2"></i>
+                <div class="font-semibold text-sm">Grooming</div>
+              </button>
+              <button type="button" class="service-btn border-2 border-gray-200 rounded-xl p-4 text-left hover:border-brand-400 transition" data-service="visit">
+                <i class="fas fa-handshake text-brand-500 mb-2"></i>
+                <div class="font-semibold text-sm">Puppy Visit</div>
+              </button>
+              <button type="button" class="service-btn border-2 border-gray-200 rounded-xl p-4 text-left hover:border-brand-400 transition" data-service="mating">
+                <i class="fas fa-heart text-brand-500 mb-2"></i>
+                <div class="font-semibold text-sm">Breeding</div>
+              </button>
+              <button type="button" class="service-btn border-2 border-gray-200 rounded-xl p-4 text-left hover:border-brand-400 transition" data-service="purchase">
+                <i class="fas fa-shopping-bag text-brand-500 mb-2"></i>
+                <div class="font-semibold text-sm">Buy Puppy</div>
+              </button>
+            </div>
+            <input type="hidden" id="selected-service" name="service" required />
+          </div>
+
+          <!-- Step 2: Date & Time -->
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label class="block font-semibold mb-2">2. Preferred Date</label>
+              <input type="date" id="booking-date" name="date" required
+                class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-2">Preferred Time</label>
+              <select id="booking-time" name="time" required
+                class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none">
+                <option value="">Select time</option>
+                <option value="09:00">09:00 AM</option>
+                <option value="10:00">10:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="14:00">02:00 PM</option>
+                <option value="15:00">03:00 PM</option>
+                <option value="16:00">04:00 PM</option>
+                <option value="17:00">05:00 PM</option>
+                <option value="18:00">06:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Step 3: Pet & Owner Info -->
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label class="block font-semibold mb-2">Your Name</label>
+              <input type="text" name="name" required placeholder="Full name"
+                class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-500 outline-none" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-2">Phone Number</label>
+              <input type="tel" name="phone" required placeholder="10-digit mobile"
+                class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-500 outline-none" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-2">Pet Name (if any)</label>
+              <input type="text" name="petName" placeholder="Your dog's name"
+                class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-500 outline-none" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-2">Breed / Type</label>
+              <input type="text" name="breed" placeholder="e.g. Labrador, Pug"
+                class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-500 outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block font-semibold mb-2">Additional Notes</label>
+            <textarea name="notes" rows="3" placeholder="Any special requirements, preferred puppy, etc."
+              class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-500 outline-none"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 rounded-xl text-lg transition shadow-lg shadow-brand-500/25">
+            <i class="fas fa-paper-plane mr-2"></i> Submit Booking Request
+          </button>
+
+          <p class="text-center text-sm text-gray-500">We will confirm availability via call/WhatsApp within a few hours.</p>
+        </form>
+
+        <!-- Success Message -->
+        <div id="booking-success" class="hidden text-center py-12">
+          <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+            <i class="fas fa-check text-4xl text-green-600"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">Request Submitted!</h3>
+          <p class="text-gray-600 mb-6">Thank you. Our team will contact you shortly to confirm the slot.</p>
+          <a href="https://wa.me/918958025752?text=Hi%20Happy%20Tails%2C%20I%20just%20submitted%20a%20booking%20request." target="_blank"
+            class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full font-semibold">
+            <i class="fab fa-whatsapp text-xl"></i> Message on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT + LOCATION ========== -->
+  <section id="about" class="py-20 md:py-28 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="text-brand-600 font-semibold tracking-wider uppercase text-sm">About Us</span>
+          <h2 class="font-display text-3xl md:text-4xl font-bold mt-2 mb-6">Happy Tails Dog Kennel</h2>
+          <p class="text-gray-600 mb-4 leading-relaxed">
+            Located in Bahadarabad, Haridwar, Happy Tails is a trusted name for dog boarding, training, grooming, responsible breeding and purebred puppy sales.
+          </p>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            We believe every dog deserves love, proper care and a happy environment. Our team treats every pet like family — ensuring hygiene, health and happiness.
+          </p>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 flex-shrink-0">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <div class="font-semibold">Address</div>
+                <div class="text-gray-600 text-sm">Peeth bazar, near Deep Public School, Bahadarabad, Haridwar, Uttarakhand 249402</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 flex-shrink-0">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div>
+                <div class="font-semibold">Timings</div>
+                <div class="text-gray-600 text-sm">Open daily · Closes 9:00 PM</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 flex-shrink-0">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>
+                <div class="font-semibold">Phone</div>
+                <div class="text-gray-600 text-sm"><a href="tel:08958025752" class="hover:text-brand-600">089580 25752</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden shadow-xl h-80 lg:h-96">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.789!2d78.0!3d29.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDU0JzAwLjAiTiA3OMKwMDAnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Happy Tails Dog Kennel Location">
+          </iframe>
+          <div class="bg-white p-4 text-center">
+            <a href="https://maps.google.com/?q=Happy+Tails+dog+kennel+Bahadarabad+Haridwar" target="_blank"
+              class="text-brand-600 font-semibold hover:underline">
+              <i class="fas fa-directions mr-1"></i> Get Directions on Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="text-brand-600 font-semibold tracking-wider uppercase text-sm">Testimonials</span>
+        <h2 class="font-display text-3xl md:text-5xl font-bold mt-2 mb-4">What Pet Parents Say</h2>
+        <div class="flex items-center justify-center gap-2 text-2xl">
+          <span class="text-yellow-400">★★★★★</span>
+          <span class="font-bold">4.8</span>
+          <span class="text-gray-500 text-base">(77 reviews)</span>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-cream rounded-2xl p-6 border border-gray-100">
+          <div class="flex items-center gap-1 text-yellow-400 mb-3">★★★★★</div>
+          <p class="text-gray-700 mb-4">"I had a great experience. The staff was friendly, professional, and handled my pet with care. My pet came back clean, well-groomed, and happy. The place was clean and hygienic."</p>
+          <div class="font-semibold">Vanshika Chauhan</div>
+          <div class="text-sm text-gray-500">5 months ago</div>
+        </div>
+        <div class="bg-cream rounded-2xl p-6 border border-gray-100">
+          <div class="flex items-center gap-1 text-yellow-400 mb-3">★★★★★</div>
+          <p class="text-gray-700 mb-4">"I had a really good experience and would highly recommend it to someone who want their dog to be groomed at home. Ritik did an amazing job at handling my dog."</p>
+          <div class="font-semibold">Saubhagya Singh</div>
+          <div class="text-sm text-gray-500">4 months ago</div>
+        </div>
+        <div class="bg-cream rounded-2xl p-6 border border-gray-100">
+          <div class="flex items-center gap-1 text-yellow-400 mb-3">★★★★★</div>
+          <p class="text-gray-700 mb-4">"Absolutely wonderful experience. The professionalism, honesty and genuine love they have for dogs is truly exceptional. Every puppy is healthy, active and well socialized."</p>
+          <div class="font-semibold">Ankit Mehla</div>
+          <div class="text-sm text-gray-500">5 months ago</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT / CTA ========== -->
+  <section id="contact" class="py-20 bg-charcoal text-white">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="font-display text-3xl md:text-4xl font-bold mb-4">Ready to Meet Your New Best Friend?</h2>
+      <p class="text-white/70 mb-8 text-lg">Call us or send a WhatsApp message — we're happy to help.</p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="tel:08958025752" class="bg-brand-500 hover:bg-brand-600 px-8 py-4 rounded-full font-bold text-lg flex items-center gap-2 transition">
+          <i class="fas fa-phone"></i> 089580 25752
+        </a>
+        <a href="https://wa.me/918958025752" target="_blank" class="bg-green-500 hover:bg-green-600 px-8 py-4 rounded-full font-bold text-lg flex items-center gap-2 transition">
+          <i class="fab fa-whatsapp text-xl"></i> WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-stone-900 text-white/80 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-9 h-9 rounded-full bg-brand-500 flex items-center justify-center text-white">
+              <i class="fas fa-paw"></i>
+            </div>
+            <span class="font-display text-xl font-bold text-white">Happy Tails</span>
+          </div>
+          <p class="text-sm">Premium dog kennel services in Haridwar. Boarding • Training • Grooming • Puppies • Breeding</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#services" class="hover:text-brand-400">Services</a></li>
+            <li><a href="#puppies" class="hover:text-brand-400">Available Puppies</a></li>
+            <li><a href="#booking" class="hover:text-brand-400">Book Appointment</a></li>
+            <li><a href="#about" class="hover:text-brand-400">About & Location</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Contact</h4>
+          <ul class="space-y-2 text-sm">
+            <li><i class="fas fa-map-marker-alt mr-2 text-brand-400"></i> Bahadarabad, Haridwar</li>
+            <li><i class="fas fa-phone mr-2 text-brand-400"></i> 089580 25752</li>
+            <li><i class="fas fa-clock mr-2 text-brand-400"></i> Open till 9 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-6 text-center text-sm">
+        © 2025 Happy Tails Dog Kennel. All rights reserved. | Demo Website
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/918958025752" target="_blank"
+    class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full flex items-center justify-center shadow-2xl transition transform hover:scale-110">
+    <i class="fab fa-whatsapp text-3xl"></i>
+  </a>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('nav-scrolled', 'group');
+        navbar.querySelectorAll('.nav-link').forEach(l => {
+          l.classList.remove('text-white/90', 'hover:text-brand-300');
+          l.classList.add('text-charcoal', 'hover:text-brand-600');
+        });
+        navbar.querySelector('span').classList.add('text-charcoal');
+        navbar.querySelector('span').classList.remove('text-white');
+      } else {
+        navbar.classList.remove('nav-scrolled', 'group');
+        navbar.querySelectorAll('.nav-link').forEach(l => {
+          l.classList.add('text-white/90', 'hover:text-brand-300');
+          l.classList.remove('text-charcoal', 'hover:text-brand-600');
+        });
+      }
+    });
+
+    // Mobile menu
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    document.querySelectorAll('#mobile-menu a').forEach(a => {
+      a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+    });
+
+    // Service selection
+    document.querySelectorAll('.service-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.service-btn').forEach(b => b.classList.remove('service-selected'));
+        btn.classList.add('service-selected');
+        document.getElementById('selected-service').value = btn.dataset.service;
+      });
+    });
+
+    // Gallery filter
+    function filterGallery(category) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-brand-500', 'text-white', 'border-brand-500');
+        b.classList.add('bg-white');
+      });
+      event.target.classList.add('bg-brand-500', 'text-white', 'border-brand-500');
+      event.target.classList.remove('bg-white');
+
+      document.querySelectorAll('.gallery-item').forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // Set min date to today
+    const dateInput = document.getElementById('booking-date');
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.min = today;
+
+    // Form submit
+    document.getElementById('booking-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (!document.getElementById('selected-service').value) {
+        alert('Please select a service');
+        return;
+      }
+      this.classList.add('hidden');
+      document.getElementById('booking-success').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
